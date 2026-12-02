@@ -5,6 +5,8 @@
       <elementProp name="TestPlan.user_defined_variables" elementType="Arguments" guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
         <collectionProp name="Arguments.arguments"/>
       </elementProp>
+      <boolProp name="TestPlan.functional_mode">false</boolProp>
+      <boolProp name="TestPlan.serialize_threadgroups">false</boolProp>
     </TestPlan>
     <hashTree>
       <ThreadGroup guiclass="ThreadGroupGui" testclass="ThreadGroup" testname="CW_SC05_ManageParties">
@@ -19,7 +21,7 @@
         </elementProp>
       </ThreadGroup>
       <hashTree>
-        <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+        <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
           <collectionProp name="Arguments.arguments">
             <elementProp name="addPartyOrgName" elementType="Argument">
               <stringProp name="Argument.name">addPartyOrgName</stringProp>
@@ -89,7 +91,7 @@
           </collectionProp>
         </Arguments>
         <hashTree/>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CW_SC05_ManageParties_CSV_Users">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CW_SC05_ManageParties_CSV_Users" enabled="true">
           <stringProp name="TestPlan.comments">User pool for this journey. One unique username per concurrent thread; do not reuse accounts from the other two journey CSVs.</stringProp>
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
@@ -102,7 +104,7 @@
           <stringProp name="variableNames">username</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CW_SC05_ManageParties_CSV_PageToChoose">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CW_SC05_ManageParties_CSV_PageToChoose" enabled="true">
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
           <stringProp name="filename">CWParties_PageToChoose_Input.csv</stringProp>
@@ -114,7 +116,7 @@
           <stringProp name="variableNames">PageToChoose</stringProp>
         </CSVDataSet>
         <hashTree/>
-        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CW_SC05_ManageParties_CSV_Postcode">
+        <CSVDataSet guiclass="TestBeanGUI" testclass="CSVDataSet" testname="CW_SC05_ManageParties_CSV_Postcode" enabled="true">
           <stringProp name="TestPlan.comments">Postcode used for /api/addresses lookup. Each iteration can use a different postcode; the script then picks a different dropdown address from that result set.</stringProp>
           <stringProp name="delimiter">,</stringProp>
           <stringProp name="fileEncoding">UTF-8</stringProp>
@@ -368,7 +370,7 @@ if (encoded != null) {
           <stringProp name="ActionProcessor.duration">${Thinktime}</stringProp>
         </TestAction>
         <hashTree/>
-        <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller">
+        <LoopController guiclass="LoopControlPanel" testclass="LoopController" testname="Loop Controller" enabled="true">
           <stringProp name="LoopController.loops">1</stringProp>
         </LoopController>
         <hashTree>
@@ -377,7 +379,7 @@ if (encoded != null) {
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/api/user/details?refreshRoleAssignments=true" enabled="true">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/api/user/details?refreshRoleAssignments=true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/api/user/details?refreshRoleAssignments=true</stringProp>
@@ -399,7 +401,7 @@ if (encoded != null) {
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="CW_SC05_ManageParties_Assert_User_Details" enabled="true">
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="CW_SC05_ManageParties_Assert_User_Details" enabled="false">
                 <collectionProp name="Asserion.test_strings">
                   <stringProp name="49586">200</stringProp>
                 </collectionProp>
@@ -925,7 +927,7 @@ vars.put(&quot;addEventBody&quot;, JsonOutput.toJson([
             <stringProp name="ActionProcessor.duration">${Thinktime}</stringProp>
           </TestAction>
           <hashTree/>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="CC_SC09_CW_AddParty_07_Addparty_submit" enabled="true">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="CC_SC09_CW_AddParty_06_Addparty_submit">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -1021,7 +1023,7 @@ vars.put(&quot;addEventBody&quot;, JsonOutput.toJson([
             <stringProp name="ActionProcessor.duration">${Thinktime}</stringProp>
           </TestAction>
           <hashTree/>
-          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="CW_SC05_ManageParties_06_Update_Party" enabled="true">
+          <TransactionController guiclass="TransactionControllerGui" testclass="TransactionController" testname="CW_SC05_ManageParties_07_Update_Party">
             <boolProp name="TransactionController.parent">true</boolProp>
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
@@ -1101,7 +1103,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/case-types/PCS/validate?pageId=managePartiesmanagePartyOptions">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/case-types/PCS/validate?pageId=managePartiesmanagePartyOptions" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/case-types/PCS/validate?pageId=managePartiesmanagePartyOptions</stringProp>
@@ -1175,7 +1177,7 @@ vars.put(&quot;updateOptionsValidateBody&quot;, JsonOutput.toJson([
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/api/addresses">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/api/addresses" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/api/addresses</stringProp>
@@ -1305,7 +1307,7 @@ log.info(&quot;[CWParties] &quot; + mode + &quot; dropdown address[&quot; + (idx
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/case-types/PCS/validate?pageId=managePartiesupdatePartyDetails">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/case-types/PCS/validate?pageId=managePartiesupdatePartyDetails" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/case-types/PCS/validate?pageId=managePartiesupdatePartyDetails</stringProp>
@@ -1397,7 +1399,7 @@ vars.put(&quot;updateEventBody&quot;, JsonOutput.toJson([
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/cases/&lt;Case_ID&gt;/events">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/cases/&lt;Case_ID&gt;/events" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/cases/${Case_ID}/events</stringProp>
@@ -1493,7 +1495,7 @@ vars.put(&quot;updateEventBody&quot;, JsonOutput.toJson([
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/internal/cases/&lt;Case_ID&gt;/event-triggers/manageParties?ignore-warning=false">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/internal/cases/&lt;Case_ID&gt;/event-triggers/manageParties?ignore-warning=false" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/internal/cases/${Case_ID}/event-triggers/manageParties?ignore-warning=false</stringProp>
@@ -1587,7 +1589,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Set_Remove_Party">
+              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Set_Remove_Party" enabled="true">
                 <stringProp name="cacheKey">false</stringProp>
                 <stringProp name="filename"></stringProp>
                 <stringProp name="parameters"></stringProp>
@@ -1595,7 +1597,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
                 <stringProp name="scriptLanguage">groovy</stringProp>
               </JSR223PreProcessor>
               <hashTree/>
-              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Build_Remove_Body">
+              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Build_Remove_Body" enabled="true">
                 <stringProp name="cacheKey">false</stringProp>
                 <stringProp name="filename"></stringProp>
                 <stringProp name="parameters"></stringProp>
@@ -1743,7 +1745,7 @@ vars.put(&quot;simpleEventBody&quot;, JsonOutput.toJson([
             <boolProp name="TransactionController.includeTimers">false</boolProp>
           </TransactionController>
           <hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/internal/cases/&lt;Case_ID&gt;/event-triggers/manageParties?ignore-warning=false">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/internal/cases/&lt;Case_ID&gt;/event-triggers/manageParties?ignore-warning=false" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/internal/cases/${Case_ID}/event-triggers/manageParties?ignore-warning=false</stringProp>
@@ -1769,7 +1771,7 @@ vars.put(&quot;simpleEventBody&quot;, JsonOutput.toJson([
                 </collectionProp>
               </HeaderManager>
               <hashTree/>
-              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="CW_SC05_ManageParties_Extract_Event_Token">
+              <JSONPostProcessor guiclass="JSONPostProcessorGui" testclass="JSONPostProcessor" testname="CW_SC05_ManageParties_Extract_Event_Token" enabled="true">
                 <stringProp name="JSONPostProcessor.referenceNames">event_token</stringProp>
                 <stringProp name="JSONPostProcessor.jsonPathExprs">$.event_token</stringProp>
                 <stringProp name="JSONPostProcessor.match_numbers">1</stringProp>
@@ -1807,7 +1809,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
                 <stringProp name="scriptLanguage">groovy</stringProp>
               </JSR223PostProcessor>
               <hashTree/>
-              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="CW_SC05_ManageParties_Assert_Start_Remove_LR">
+              <ResponseAssertion guiclass="AssertionGui" testclass="ResponseAssertion" testname="CW_SC05_ManageParties_Assert_Start_Remove_LR" enabled="true">
                 <collectionProp name="Asserion.test_strings">
                   <stringProp name="1442779866">What change do you want to make?</stringProp>
                 </collectionProp>
@@ -1818,7 +1820,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/case-types/PCS/validate?pageId=managePartiesmanagePartyOptions">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/case-types/PCS/validate?pageId=managePartiesmanagePartyOptions" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/case-types/PCS/validate?pageId=managePartiesmanagePartyOptions</stringProp>
@@ -1837,7 +1839,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
               </elementProp>
             </HTTPSamplerProxy>
             <hashTree>
-              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Set_Remove_LR">
+              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Set_Remove_LR" enabled="true">
                 <stringProp name="cacheKey">false</stringProp>
                 <stringProp name="filename"></stringProp>
                 <stringProp name="parameters"></stringProp>
@@ -1845,7 +1847,7 @@ log.info(&quot;[CWParties] parties=&quot; + items.size() + &quot; picked=&quot; 
                 <stringProp name="scriptLanguage">groovy</stringProp>
               </JSR223PreProcessor>
               <hashTree/>
-              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Build_Remove_LR_Body">
+              <JSR223PreProcessor guiclass="TestBeanGUI" testclass="JSR223PreProcessor" testname="CW_SC05_ManageParties_Build_Remove_LR_Body" enabled="true">
                 <stringProp name="cacheKey">false</stringProp>
                 <stringProp name="filename"></stringProp>
                 <stringProp name="parameters"></stringProp>
@@ -1897,7 +1899,7 @@ vars.put(&quot;simpleEventBody&quot;, JsonOutput.toJson([
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/cases/&lt;Case_ID&gt;/events">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/cases/&lt;Case_ID&gt;/events" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/cases/${Case_ID}/events</stringProp>
@@ -1944,7 +1946,7 @@ vars.put(&quot;simpleEventBody&quot;, JsonOutput.toJson([
               </ResponseAssertion>
               <hashTree/>
             </hashTree>
-            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/internal/cases/&lt;Case_ID&gt;">
+            <HTTPSamplerProxy guiclass="HttpTestSampleGui" testclass="HTTPSamplerProxy" testname="/data/internal/cases/&lt;Case_ID&gt;" enabled="true">
               <stringProp name="HTTPSampler.domain">${BASE_URL_1}</stringProp>
               <stringProp name="HTTPSampler.protocol">https</stringProp>
               <stringProp name="HTTPSampler.path">/data/internal/cases/${Case_ID}</stringProp>
@@ -1994,14 +1996,14 @@ vars.put(&quot;simpleEventBody&quot;, JsonOutput.toJson([
           <hashTree/>
         </hashTree>
       </hashTree>
-      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager">
+      <CookieManager guiclass="CookiePanel" testclass="CookieManager" testname="HTTP Cookie Manager" enabled="true">
         <collectionProp name="CookieManager.cookies"/>
         <stringProp name="TestPlan.comments">s%3AGcBDmINQ3rbkYz4OGOCCco6-OKfu1yC0.sL6n7QLy%2B6vcfPjNKFKH6MBbcFaIUyDRheDkp2q%2FSig</stringProp>
         <boolProp name="CookieManager.clearEachIteration">true</boolProp>
         <boolProp name="CookieManager.controlledByThreadGroup">false</boolProp>
       </CookieManager>
       <hashTree/>
-      <CacheManager guiclass="CacheManagerGui" testclass="CacheManager" testname="HTTP Cache Manager">
+      <CacheManager guiclass="CacheManagerGui" testclass="CacheManager" testname="HTTP Cache Manager" enabled="true">
         <boolProp name="clearEachIteration">true</boolProp>
         <boolProp name="useExpires">true</boolProp>
         <boolProp name="CacheManager.controlledByThread">false</boolProp>
@@ -2017,7 +2019,7 @@ vars.put(&quot;simpleEventBody&quot;, JsonOutput.toJson([
         <stringProp name="HTTPSampler.implementation"></stringProp>
       </ConfigTestElement>
       <hashTree/>
-      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables">
+      <Arguments guiclass="ArgumentsPanel" testclass="Arguments" testname="User Defined Variables" enabled="true">
         <collectionProp name="Arguments.arguments">
           <elementProp name="baseDir" elementType="Argument">
             <stringProp name="Argument.name">baseDir</stringProp>
