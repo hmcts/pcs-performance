@@ -1,0 +1,43 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796646479590,8,Normalize Username And Case ID,200,OK,CC-Manage Case Flag 1-1,text,true,,0,0,1,1,null,0,0,0
+1796646493601,783,GET /cases,200,OK,CC-Manage Case Flag 1-1,text,true,,1073996,4837,1,1,https://manage-case.perftest.platform.hmcts.net/cases,209,0,130
+1796646493601,209,GET /cases-0,200,OK,CC-Manage Case Flag 1-1,text,true,,8942,561,1,1,https://manage-case.perftest.platform.hmcts.net/cases,209,0,130
+1796646493811,53,GET /cases-1,200,OK,CC-Manage Case Flag 1-1,bin,true,,8034,821,1,1,https://manage-case.perftest.platform.hmcts.net/favicon.ico,53,0,0
+1796646493865,127,GET /cases-2,200,OK,CC-Manage Case Flag 1-1,text,true,,303702,885,1,1,https://manage-case.perftest.platform.hmcts.net/ruxitagentjs_ICA7NQVfgqrux_10349261020121938.js,43,0,0
+1796646493993,181,GET /cases-3,200,OK,CC-Manage Case Flag 1-1,text,true,,434103,857,1,1,https://manage-case.perftest.platform.hmcts.net/styles-VPI4S5ST.css,61,0,0
+1796646494175,59,GET /cases-4,200,OK,CC-Manage Case Flag 1-1,text,true,,39227,859,1,1,https://manage-case.perftest.platform.hmcts.net/polyfills-RV3JTMEC.js,53,0,0
+1796646494235,149,GET /cases-5,200,OK,CC-Manage Case Flag 1-1,text,true,,279988,854,1,1,https://manage-case.perftest.platform.hmcts.net/main-4RRMM7HX.js,65,0,0
+1796646479599,783,CC_SC01_ManageCaseFlag_01_Launch,200,"Number of samples in transaction : 1, number of failing samples : 0",CC-Manage Case Flag 1-1,,true,,1073996,4837,1,1,null,209,14004,130
+1796646508391,1074,GET /auth/login,200,OK,CC-Manage Case Flag 1-1,text,true,,236625,10110,1,1,https://idam-web-public.perftest.platform.hmcts.net/enter-email,70,0,0
+1796646508391,70,GET /auth/login-0,302,Found,CC-Manage Case Flag 1-1,,true,,3814,815,1,1,https://manage-case.perftest.platform.hmcts.net/auth/login,70,0,0
+1796646508462,169,GET /auth/login-1,302,Found,CC-Manage Case Flag 1-1,text,true,,2121,1102,1,1,https://idam-web-public.perftest.platform.hmcts.net/o/authorize?client_id=xuiwebapp&scope=profile%20openid%20roles%20manage-user%20create-user%20search-user&response_type=code&redirect_uri=https%3A%2F%2Fmanage-case.perftest.platform.hmcts.net%2Foauth2%2Fcallback&state=5itoEoMUlYwBr2A26cONjEMpCw9WcnCUAHryidyRHOQ&prompt=login&nonce=367N0J_fO6KYhlGmX8WOG0FhrD5rQ9o7mWrwOxXhCK4&keepSessionInfo=false&failureMessage=true&code_challenge=tjdp3z7ShxDjCHaWABDX8NNsoGy4Azzgzk6kIqeh7bA&code_challenge_method=S256,169,0,83
+1796646508632,414,GET /auth/login-2,307,Temporary Redirect,CC-Manage Case Flag 1-1,text,true,,2416,1073,1,1,https://idam-web-public.perftest.platform.hmcts.net/login?client_id=xuiwebapp&redirect_uri=https://manage-case.perftest.platform.hmcts.net/oauth2/callback&state=5itoEoMUlYwBr2A26cONjEMpCw9WcnCUAHryidyRHOQ&nonce=367N0J_fO6KYhlGmX8WOG0FhrD5rQ9o7mWrwOxXhCK4&response_type=code&scope=profile%20openid%20roles%20manage-user%20create-user%20search-user&code_challenge=tjdp3z7ShxDjCHaWABDX8NNsoGy4Azzgzk6kIqeh7bA&code_challenge_method=S256&prompt=,414,0,0
+1796646509047,68,GET /auth/login-3,200,OK,CC-Manage Case Flag 1-1,text,true,,15935,1261,1,1,https://idam-web-public.perftest.platform.hmcts.net/enter-email,68,0,0
+1796646509117,62,GET /auth/login-4,200,OK,CC-Manage Case Flag 1-1,bin,true,,14638,1463,1,1,https://idam-web-public.perftest.platform.hmcts.net/assets/images/favicon.ico,60,0,0
+1796646509180,47,GET /auth/login-5,200,OK,CC-Manage Case Flag 1-1,text,true,,2229,1463,1,1,https://idam-web-public.perftest.platform.hmcts.net/assets/images/favicon.svg,47,0,0
+1796646509228,103,GET /auth/login-6,200,OK,CC-Manage Case Flag 1-1,text,true,,141826,1467,1,1,https://idam-web-public.perftest.platform.hmcts.net/main.a550ba07cfb567dfe6b9.css,60,0,0
+1796646509396,69,GET /auth/login-7,200,OK,CC-Manage Case Flag 1-1,text,true,,53646,1466,1,1,https://idam-web-public.perftest.platform.hmcts.net/main.9e30cfc00dfae3a132fb.js,62,0,0
+1796646518473,60,POST  /enter-email,307,Temporary Redirect,CC-Manage Case Flag 1-1,text,true,,2683,1837,1,1,https://idam-web-public.perftest.platform.hmcts.net/enter-email,60,0,0
+1796646527539,78,GET /enter-password,200,OK,CC-Manage Case Flag 1-1,text,true,,16542,1588,1,1,https://idam-web-public.perftest.platform.hmcts.net/enter-password,78,0,0
+1796646527539,78,GET /enter-password-0,200,OK,CC-Manage Case Flag 1-1,text,true,,16542,1588,1,1,https://idam-web-public.perftest.platform.hmcts.net/enter-password,78,0,0
+1796646536627,1249,POST /enter-password,200,OK,CC-Manage Case Flag 1-1,text,true,,780705,15353,1,1,https://manage-case.perftest.platform.hmcts.net/,233,0,0
+1796646536627,233,POST /enter-password-0,302,Found,CC-Manage Case Flag 1-1,text,true,,5001,1895,1,1,https://idam-web-public.perftest.platform.hmcts.net/enter-password,233,0,0
+1796646536861,477,POST /enter-password-1,302,Found,CC-Manage Case Flag 1-1,text,true,,5664,1176,1,1,https://manage-case.perftest.platform.hmcts.net/oauth2/callback?code=t10AhgJDqECAZ3S3KHAREvGRzbM&iss=https%3A%2F%2Fidam-web-public.perftest.platform.hmcts.net%2Fo&state=5itoEoMUlYwBr2A26cONjEMpCw9WcnCUAHryidyRHOQ&client_id=xuiwebapp,477,0,0
+1796646537339,64,POST /enter-password-2,200,OK,CC-Manage Case Flag 1-1,text,true,,8590,2443,1,1,https://manage-case.perftest.platform.hmcts.net/,64,0,0
+1796646537404,55,POST /enter-password-3,200,OK,CC-Manage Case Flag 1-1,bin,true,,8059,2454,1,1,https://manage-case.perftest.platform.hmcts.net/favicon.ico,55,0,0
+1796646537459,163,POST /enter-password-4,200,OK,CC-Manage Case Flag 1-1,text,true,,434126,2462,1,1,https://manage-case.perftest.platform.hmcts.net/styles-VPI4S5ST.css,68,0,0
+1796646537668,72,POST /enter-password-5,200,OK,CC-Manage Case Flag 1-1,text,true,,39251,2464,1,1,https://manage-case.perftest.platform.hmcts.net/polyfills-RV3JTMEC.js,69,0,0
+1796646537740,136,POST /enter-password-6,200,OK,CC-Manage Case Flag 1-1,text,true,,280014,2459,1,1,https://manage-case.perftest.platform.hmcts.net/main-4RRMM7HX.js,68,0,0
+1796646551880,641,GET /cases,200,OK,CC-Manage Case Flag 1-1,text,true,,769925,11352,1,1,https://manage-case.perftest.platform.hmcts.net/cases,135,0,0
+1796646551880,135,GET /cases-0,200,OK,CC-Manage Case Flag 1-1,text,true,,8574,2261,1,1,https://manage-case.perftest.platform.hmcts.net/cases,135,0,0
+1796646552016,49,GET /cases-1,200,OK,CC-Manage Case Flag 1-1,bin,true,,8034,2267,1,1,https://manage-case.perftest.platform.hmcts.net/favicon.ico,49,0,0
+1796646552066,259,GET /cases-2,200,OK,CC-Manage Case Flag 1-1,text,true,,434102,2275,1,1,https://manage-case.perftest.platform.hmcts.net/styles-VPI4S5ST.css,65,0,0
+1796646552327,62,GET /cases-3,200,OK,CC-Manage Case Flag 1-1,text,true,,39226,2277,1,1,https://manage-case.perftest.platform.hmcts.net/polyfills-RV3JTMEC.js,58,0,0
+1796646552389,132,GET /cases-4,200,OK,CC-Manage Case Flag 1-1,text,true,,279989,2272,1,1,https://manage-case.perftest.platform.hmcts.net/main-4RRMM7HX.js,60,0,0
+1796646494385,3102,CC_SC01_ManageCaseFlag_02_Login,200,"Number of samples in transaction : 5, number of failing samples : 0",CC-Manage Case Flag 1-1,,true,,1806480,40240,1,1,null,576,55035,0
+1796646566528,2069,CC_SC01_ManageCaseFlag_03_Search_Case_By_ID,200,OK,CC-Manage Case Flag 1-1,text,true,,332982,2277,1,1,https://manage-case.perftest.platform.hmcts.net/data/internal/cases/1786015432715353,1977,0,271
+1796646745667,1654,CC_SC01_ManageCaseFlag_04_Open_Case,200,OK,CC-Manage Case Flag 1-1,text,true,,332982,2277,1,1,https://manage-case.perftest.platform.hmcts.net/data/internal/cases/1786015432715353,1522,0,170
+1796646924327,414,CC_SC01_ManageCaseFlag_05_Get_Profile,200,OK,CC-Manage Case Flag 1-1,text,true,,65635,2247,1,1,https://manage-case.perftest.platform.hmcts.net/data/internal/profile,384,0,139
+1796647101747,1848,CC_SC01_ManageCaseFlag_06_Start_CreateFlags,200,OK,CC-Manage Case Flag 1-1,text,true,,256944,2317,1,1,https://manage-case.perftest.platform.hmcts.net/data/internal/cases/1786015432715353/event-triggers/createFlags?ignore-warning=false,1692,0,126
+1796647292650,389,CC_SC01_ManageCaseFlag_07_Get_Flag_RefData,200,OK,CC-Manage Case Flag 1-1,text,true,,6199,2259,1,1,https://manage-case.perftest.platform.hmcts.net/refdata/commondata/caseflags/service-id=AAA3?flag-type=CASE&welsh-required=Y&available-external-flag=N,388,0,141
+1796647482022,41,Build CreateFlags Event Body,200,OK,CC-Manage Case Flag 1-1,text,true,,0,0,1,1,null,0,0,0
